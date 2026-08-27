@@ -10,8 +10,16 @@
 // injection-safe way to do a bulk load with more than one type.
 //
 // Usage: npm run seed
+import { fileURLToPath } from 'node:url';
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
 import { getDriver, closeDriver } from '../lib/neo4j.js';
-import data from './seed-data.json' assert { type: 'json' };
+
+// Read + JSON.parse instead of a JSON import attribute — the import-assertion
+// syntax (`assert`/`with { type: 'json' }`) differs across Node versions, so
+// this avoids pinning the script to whichever one happens to be installed.
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const data = JSON.parse(readFileSync(path.join(__dirname, 'seed-data.json'), 'utf-8'));
 
 const LABELLED_SETS = [
   ['Technology', data.technologies],
