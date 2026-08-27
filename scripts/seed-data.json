@@ -1,0 +1,1096 @@
+{
+  "technologies": [
+    {
+      "name": "React",
+      "properties": {
+        "category": "Frontend",
+        "description": "A component-based JavaScript library for building user interfaces."
+      }
+    },
+    {
+      "name": "Vue",
+      "properties": {
+        "category": "Frontend",
+        "description": "An approachable, incrementally adoptable frontend framework."
+      }
+    },
+    {
+      "name": "Angular",
+      "properties": {
+        "category": "Frontend",
+        "description": "A full-featured, opinionated frontend framework built on TypeScript."
+      }
+    },
+    {
+      "name": "Svelte",
+      "properties": {
+        "category": "Frontend",
+        "description": "A frontend framework that compiles components into vanilla JS at build time."
+      }
+    },
+    {
+      "name": "Next.js",
+      "properties": {
+        "category": "Frontend",
+        "description": "A React framework adding server-side rendering, routing, and API routes."
+      }
+    },
+    {
+      "name": "Redux",
+      "properties": {
+        "category": "Frontend",
+        "description": "A predictable state container commonly paired with React."
+      }
+    },
+    {
+      "name": "Tailwind CSS",
+      "properties": {
+        "category": "Frontend",
+        "description": "A utility-first CSS framework for building custom designs directly in markup."
+      }
+    },
+    {
+      "name": "Vite",
+      "properties": {
+        "category": "Frontend",
+        "description": "A fast frontend build tool and dev server."
+      }
+    },
+    {
+      "name": "Node.js",
+      "properties": {
+        "category": "Backend",
+        "description": "A JavaScript runtime built on Chrome's V8 engine for server-side code."
+      }
+    },
+    {
+      "name": "Express",
+      "properties": {
+        "category": "Backend",
+        "description": "A minimal, unopinionated web framework for Node.js."
+      }
+    },
+    {
+      "name": "NestJS",
+      "properties": {
+        "category": "Backend",
+        "description": "A structured, TypeScript-first Node.js framework inspired by Angular's architecture."
+      }
+    },
+    {
+      "name": "Django",
+      "properties": {
+        "category": "Backend",
+        "description": "A batteries-included Python web framework."
+      }
+    },
+    {
+      "name": "Flask",
+      "properties": {
+        "category": "Backend",
+        "description": "A lightweight Python web framework."
+      }
+    },
+    {
+      "name": "FastAPI",
+      "properties": {
+        "category": "Backend",
+        "description": "A modern Python web framework built for speed and automatic API docs."
+      }
+    },
+    {
+      "name": "Spring Boot",
+      "properties": {
+        "category": "Backend",
+        "description": "An opinionated framework for building production-ready Java applications."
+      }
+    },
+    {
+      "name": "Ruby on Rails",
+      "properties": {
+        "category": "Backend",
+        "description": "A convention-over-configuration web framework for Ruby."
+      }
+    },
+    {
+      "name": "PostgreSQL",
+      "properties": {
+        "category": "Database",
+        "description": "An open-source relational database known for standards compliance and extensibility."
+      }
+    },
+    {
+      "name": "MongoDB",
+      "properties": {
+        "category": "Database",
+        "description": "A document-oriented NoSQL database."
+      }
+    },
+    {
+      "name": "Redis",
+      "properties": {
+        "category": "Database",
+        "description": "An in-memory key-value store used for caching and pub/sub."
+      }
+    },
+    {
+      "name": "MySQL",
+      "properties": {
+        "category": "Database",
+        "description": "A widely used open-source relational database."
+      }
+    },
+    {
+      "name": "Neo4j",
+      "properties": {
+        "category": "Database",
+        "description": "A native graph database using the Cypher query language."
+      }
+    },
+    {
+      "name": "Elasticsearch",
+      "properties": {
+        "category": "Database",
+        "description": "A distributed search and analytics engine."
+      }
+    },
+    {
+      "name": "Docker",
+      "properties": {
+        "category": "DevOps",
+        "description": "A platform for packaging applications into portable containers."
+      }
+    },
+    {
+      "name": "Kubernetes",
+      "properties": {
+        "category": "DevOps",
+        "description": "A container orchestration platform for automating deployment and scaling."
+      }
+    },
+    {
+      "name": "Terraform",
+      "properties": {
+        "category": "DevOps",
+        "description": "An infrastructure-as-code tool for provisioning cloud resources declaratively."
+      }
+    },
+    {
+      "name": "AWS",
+      "properties": {
+        "category": "Cloud",
+        "description": "Amazon's cloud computing platform."
+      }
+    },
+    {
+      "name": "GitHub Actions",
+      "properties": {
+        "category": "DevOps",
+        "description": "A CI/CD platform integrated into GitHub repositories."
+      }
+    },
+    {
+      "name": "Vercel",
+      "properties": {
+        "category": "Cloud",
+        "description": "A deployment platform optimized for frontend frameworks like Next.js."
+      }
+    },
+    {
+      "name": "JavaScript",
+      "properties": {
+        "category": "Language",
+        "description": "The dynamic scripting language of the web."
+      }
+    },
+    {
+      "name": "TypeScript",
+      "properties": {
+        "category": "Language",
+        "description": "A statically typed superset of JavaScript."
+      }
+    },
+    {
+      "name": "Python",
+      "properties": {
+        "category": "Language",
+        "description": "A general-purpose language known for readability and a broad ecosystem."
+      }
+    },
+    {
+      "name": "Go",
+      "properties": {
+        "category": "Language",
+        "description": "A statically typed, compiled language designed for simplicity and concurrency."
+      }
+    },
+    {
+      "name": "Java",
+      "properties": {
+        "category": "Language",
+        "description": "A statically typed, object-oriented language running on the JVM."
+      }
+    },
+    {
+      "name": "Ruby",
+      "properties": {
+        "category": "Language",
+        "description": "A dynamic, object-oriented language prioritizing developer happiness."
+      }
+    },
+    {
+      "name": "React Native",
+      "properties": {
+        "category": "Mobile",
+        "description": "A framework for building native mobile apps using React."
+      }
+    },
+    {
+      "name": "Flutter",
+      "properties": {
+        "category": "Mobile",
+        "description": "A UI toolkit for building natively compiled apps from a single codebase."
+      }
+    },
+    {
+      "name": "Swift",
+      "properties": {
+        "category": "Mobile",
+        "description": "Apple's language for iOS and macOS development."
+      }
+    },
+    {
+      "name": "Kotlin",
+      "properties": {
+        "category": "Mobile",
+        "description": "A statically typed language that runs on the JVM, popular for Android."
+      }
+    },
+    {
+      "name": "Jest",
+      "properties": {
+        "category": "Testing",
+        "description": "A JavaScript testing framework focused on simplicity."
+      }
+    },
+    {
+      "name": "Playwright",
+      "properties": {
+        "category": "Testing",
+        "description": "A cross-browser end-to-end testing and automation framework."
+      }
+    },
+    {
+      "name": "Cypress",
+      "properties": {
+        "category": "Testing",
+        "description": "A JavaScript end-to-end testing framework for web applications."
+      }
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Virtual DOM",
+      "properties": {
+        "description": "An in-memory representation of the UI used to batch and minimize real DOM updates."
+      }
+    },
+    {
+      "name": "REST API",
+      "properties": {
+        "description": "An architectural style for networked APIs built around resources and HTTP verbs."
+      }
+    },
+    {
+      "name": "GraphQL API",
+      "properties": {
+        "description": "A query language for APIs that lets clients request exactly the fields they need."
+      }
+    },
+    {
+      "name": "Component-Based Architecture",
+      "properties": {
+        "description": "Building UIs from small, reusable, self-contained pieces."
+      }
+    },
+    {
+      "name": "Server-Side Rendering",
+      "properties": {
+        "description": "Rendering pages on the server so the browser receives ready-to-display HTML."
+      }
+    },
+    {
+      "name": "Static Site Generation",
+      "properties": {
+        "description": "Pre-rendering pages at build time instead of on each request."
+      }
+    },
+    {
+      "name": "Microservices",
+      "properties": {
+        "description": "Structuring an application as a set of independently deployable services."
+      }
+    },
+    {
+      "name": "Containerization",
+      "properties": {
+        "description": "Packaging an application with its dependencies into a portable, isolated unit."
+      }
+    },
+    {
+      "name": "CI/CD",
+      "properties": {
+        "description": "Automating the build, test, and release pipeline for software changes."
+      }
+    },
+    {
+      "name": "Object-Relational Mapping",
+      "properties": {
+        "description": "Mapping application objects to rows in a relational database."
+      }
+    },
+    {
+      "name": "State Management",
+      "properties": {
+        "description": "Coordinating and sharing application data across components over time."
+      }
+    },
+    {
+      "name": "Type Safety",
+      "properties": {
+        "description": "Catching type errors at compile time instead of at runtime."
+      }
+    },
+    {
+      "name": "Event Loop",
+      "properties": {
+        "description": "The runtime mechanism that lets single-threaded JavaScript handle async work."
+      }
+    },
+    {
+      "name": "Middleware",
+      "properties": {
+        "description": "Functions that intercept and process requests before they reach a route handler."
+      }
+    },
+    {
+      "name": "Responsive Design",
+      "properties": {
+        "description": "Designing layouts that adapt cleanly across screen sizes."
+      }
+    },
+    {
+      "name": "Infrastructure as Code",
+      "properties": {
+        "description": "Defining and provisioning infrastructure through versioned configuration."
+      }
+    }
+  ],
+  "skills": [
+    {
+      "name": "JSX",
+      "properties": {
+        "description": "Writing HTML-like syntax directly inside JavaScript component code."
+      }
+    },
+    {
+      "name": "Async/Await",
+      "properties": {
+        "description": "Writing asynchronous code that reads like synchronous code."
+      }
+    },
+    {
+      "name": "SQL Querying",
+      "properties": {
+        "description": "Writing and optimizing queries against relational databases."
+      }
+    },
+    {
+      "name": "API Design",
+      "properties": {
+        "description": "Designing clear, consistent, and versionable service interfaces."
+      }
+    },
+    {
+      "name": "Unit Testing",
+      "properties": {
+        "description": "Writing isolated tests for individual functions and components."
+      }
+    },
+    {
+      "name": "Git Version Control",
+      "properties": {
+        "description": "Tracking and collaborating on code changes with branches and history."
+      }
+    },
+    {
+      "name": "Database Schema Design",
+      "properties": {
+        "description": "Modeling entities and relationships for efficient, correct storage."
+      }
+    },
+    {
+      "name": "Cloud Deployment",
+      "properties": {
+        "description": "Shipping and configuring applications on cloud infrastructure."
+      }
+    },
+    {
+      "name": "Container Orchestration",
+      "properties": {
+        "description": "Managing the lifecycle of containerized workloads at scale."
+      }
+    },
+    {
+      "name": "UI/UX Fundamentals",
+      "properties": {
+        "description": "Applying layout, hierarchy, and interaction principles to interfaces."
+      }
+    },
+    {
+      "name": "Debugging",
+      "properties": {
+        "description": "Systematically isolating and fixing defects in running code."
+      }
+    },
+    {
+      "name": "Performance Optimization",
+      "properties": {
+        "description": "Identifying and removing bottlenecks in an application."
+      }
+    },
+    {
+      "name": "Authentication & Authorization",
+      "properties": {
+        "description": "Verifying identity and enforcing access control in an app."
+      }
+    },
+    {
+      "name": "Data Modeling",
+      "properties": {
+        "description": "Structuring data \u2014 relational or graph \u2014 to match how it will be queried."
+      }
+    },
+    {
+      "name": "Cypher Query Writing",
+      "properties": {
+        "description": "Writing pattern-matching queries against a property graph."
+      }
+    },
+    {
+      "name": "Component Testing",
+      "properties": {
+        "description": "Testing UI components in isolation from the rest of the app."
+      }
+    }
+  ],
+  "roles": [
+    {
+      "name": "Frontend Developer",
+      "properties": {
+        "description": "Builds the user-facing layer of web applications."
+      }
+    },
+    {
+      "name": "Backend Developer",
+      "properties": {
+        "description": "Builds the server-side logic, APIs, and data layer of an application."
+      }
+    },
+    {
+      "name": "Full Stack Developer",
+      "properties": {
+        "description": "Works across both the frontend and backend of an application."
+      }
+    },
+    {
+      "name": "DevOps Engineer",
+      "properties": {
+        "description": "Builds and maintains the infrastructure and delivery pipeline."
+      }
+    },
+    {
+      "name": "Mobile Developer",
+      "properties": {
+        "description": "Builds native or cross-platform mobile applications."
+      }
+    },
+    {
+      "name": "Data Engineer",
+      "properties": {
+        "description": "Builds pipelines and systems that move and model data reliably."
+      }
+    },
+    {
+      "name": "Site Reliability Engineer",
+      "properties": {
+        "description": "Keeps production systems available, observable, and fast."
+      }
+    },
+    {
+      "name": "QA Engineer",
+      "properties": {
+        "description": "Designs and automates tests to catch regressions before release."
+      }
+    },
+    {
+      "name": "Cloud Architect",
+      "properties": {
+        "description": "Designs the cloud infrastructure an application runs on."
+      }
+    },
+    {
+      "name": "Software Architect",
+      "properties": {
+        "description": "Makes system-wide structural and technology decisions."
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "type": "RELATED_TO",
+      "from": "React",
+      "to": "Redux"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "React",
+      "to": "Next.js"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "React",
+      "to": "React Native"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Next.js",
+      "to": "Vercel"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Next.js",
+      "to": "React"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Vue",
+      "to": "Vite"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Angular",
+      "to": "TypeScript"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Svelte",
+      "to": "Vite"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Redux",
+      "to": "React"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Node.js",
+      "to": "Express"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Express",
+      "to": "Node.js"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "NestJS",
+      "to": "Node.js"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "NestJS",
+      "to": "TypeScript"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Django",
+      "to": "Python"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Flask",
+      "to": "Python"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "FastAPI",
+      "to": "Python"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Spring Boot",
+      "to": "Java"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Ruby on Rails",
+      "to": "Ruby"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "MongoDB",
+      "to": "Node.js"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Redis",
+      "to": "Node.js"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Neo4j",
+      "to": "Node.js"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Docker",
+      "to": "Kubernetes"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Kubernetes",
+      "to": "Docker"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Terraform",
+      "to": "AWS"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "AWS",
+      "to": "Docker"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "GitHub Actions",
+      "to": "Docker"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Vercel",
+      "to": "Next.js"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "TypeScript",
+      "to": "JavaScript"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "JavaScript",
+      "to": "Node.js"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Python",
+      "to": "Django"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Go",
+      "to": "Kubernetes"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "React Native",
+      "to": "React"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Flutter",
+      "to": "React Native"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Jest",
+      "to": "React"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Playwright",
+      "to": "React"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Cypress",
+      "to": "React"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "PostgreSQL",
+      "to": "MySQL"
+    },
+    {
+      "type": "RELATED_TO",
+      "from": "Elasticsearch",
+      "to": "MongoDB"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "React",
+      "to": "JSX"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "React",
+      "to": "Component Testing"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Redux",
+      "to": "State Management"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Next.js",
+      "to": "Cloud Deployment"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Node.js",
+      "to": "Async/Await"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Express",
+      "to": "API Design"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Express",
+      "to": "Authentication & Authorization"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "NestJS",
+      "to": "API Design"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Django",
+      "to": "Database Schema Design"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Flask",
+      "to": "API Design"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "FastAPI",
+      "to": "API Design"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "FastAPI",
+      "to": "Async/Await"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Spring Boot",
+      "to": "API Design"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Ruby on Rails",
+      "to": "Database Schema Design"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "PostgreSQL",
+      "to": "SQL Querying"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "MySQL",
+      "to": "SQL Querying"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "MongoDB",
+      "to": "Data Modeling"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Neo4j",
+      "to": "Cypher Query Writing"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Docker",
+      "to": "Container Orchestration"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Kubernetes",
+      "to": "Container Orchestration"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Terraform",
+      "to": "Cloud Deployment"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "AWS",
+      "to": "Cloud Deployment"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "GitHub Actions",
+      "to": "Git Version Control"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "TypeScript",
+      "to": "Debugging"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "React Native",
+      "to": "UI/UX Fundamentals"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Jest",
+      "to": "Unit Testing"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Playwright",
+      "to": "Unit Testing"
+    },
+    {
+      "type": "REQUIRES",
+      "from": "Cypress",
+      "to": "Unit Testing"
+    },
+    {
+      "type": "USED_IN",
+      "from": "JSX",
+      "to": "Frontend Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "UI/UX Fundamentals",
+      "to": "Frontend Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Component Testing",
+      "to": "Frontend Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "State Management",
+      "to": "Frontend Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "API Design",
+      "to": "Backend Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Async/Await",
+      "to": "Backend Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Authentication & Authorization",
+      "to": "Backend Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "SQL Querying",
+      "to": "Backend Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Data Modeling",
+      "to": "Data Engineer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Cypher Query Writing",
+      "to": "Data Engineer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Database Schema Design",
+      "to": "Data Engineer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Container Orchestration",
+      "to": "DevOps Engineer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Cloud Deployment",
+      "to": "DevOps Engineer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Cloud Deployment",
+      "to": "Cloud Architect"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Git Version Control",
+      "to": "Full Stack Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Debugging",
+      "to": "Full Stack Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Unit Testing",
+      "to": "QA Engineer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Performance Optimization",
+      "to": "Site Reliability Engineer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "API Design",
+      "to": "Software Architect"
+    },
+    {
+      "type": "USED_IN",
+      "from": "Data Modeling",
+      "to": "Software Architect"
+    },
+    {
+      "type": "USED_IN",
+      "from": "JSX",
+      "to": "Full Stack Developer"
+    },
+    {
+      "type": "USED_IN",
+      "from": "API Design",
+      "to": "Full Stack Developer"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Virtual DOM",
+      "to": "React"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Component-Based Architecture",
+      "to": "React"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Component-Based Architecture",
+      "to": "Vue"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Component-Based Architecture",
+      "to": "Angular"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Component-Based Architecture",
+      "to": "Svelte"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Server-Side Rendering",
+      "to": "Next.js"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Static Site Generation",
+      "to": "Next.js"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Middleware",
+      "to": "Express"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Event Loop",
+      "to": "Node.js"
+    },
+    {
+      "type": "PART_OF",
+      "from": "REST API",
+      "to": "Express"
+    },
+    {
+      "type": "PART_OF",
+      "from": "REST API",
+      "to": "Django"
+    },
+    {
+      "type": "PART_OF",
+      "from": "REST API",
+      "to": "Flask"
+    },
+    {
+      "type": "PART_OF",
+      "from": "GraphQL API",
+      "to": "NestJS"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Object-Relational Mapping",
+      "to": "Django"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Object-Relational Mapping",
+      "to": "Ruby on Rails"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Microservices",
+      "to": "Kubernetes"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Containerization",
+      "to": "Docker"
+    },
+    {
+      "type": "PART_OF",
+      "from": "CI/CD",
+      "to": "GitHub Actions"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Infrastructure as Code",
+      "to": "Terraform"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Type Safety",
+      "to": "TypeScript"
+    },
+    {
+      "type": "PART_OF",
+      "from": "Responsive Design",
+      "to": "Tailwind CSS"
+    }
+  ]
+}

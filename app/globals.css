@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --node-technology: #0e7c7b;
+  --node-skill: #c77d2b;
+  --node-role: #7b5fc9;
+  --node-concept: #3d6fb0;
+}
+
+html,
+body {
+  background: theme('colors.paper');
+  color: theme('colors.ink');
+}
+
+body {
+  font-family: theme('fontFamily.sans');
+}
+
+/* react-force-graph renders a canvas the library sizes itself — this just
+   makes sure its wrapper never overflows the card that contains it. */
+.graph-canvas-wrap canvas {
+  border-radius: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
