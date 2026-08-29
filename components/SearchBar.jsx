@@ -9,13 +9,14 @@ const TYPE_COLOR = {
   Concept: 'var(--node-concept)',
 };
 
-/**
- * Debounced search box backed by /api/search. Calling code decides what
- * happens on selection (the landing page routes to /explorer, the explorer
- * page re-centers the graph).
- */
-export default function SearchBar({ placeholder = 'Search technologies, skills, roles, concepts…', autoFocus = false, onSelect }) {
-  const [query, setQuery] = useState('');
+
+export default function SearchBar({
+  placeholder = 'Search technologies, skills, roles, concepts…',
+  autoFocus = false,
+  initialQuery = '',
+  onSelect,
+}) {
+  const [query, setQuery] = useState(initialQuery);
   const [results, setResults] = useState([]);
   const [status, setStatus] = useState('idle'); // idle | loading | error
   const [open, setOpen] = useState(false);

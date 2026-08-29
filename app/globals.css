@@ -25,6 +25,17 @@ body {
   border-radius: 12px;
 }
 
+/* A quiet dot grid behind the landing page's hero card — a nod to the graph
+   itself without drawing attention away from the card in front of it. The
+   card's own opaque background already covers the dots directly behind it;
+   fading the grid out toward the far edges keeps the corners quiet too. */
+.hero-grid {
+  background-image: radial-gradient(circle, #D7DEE1 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(ellipse 75% 75% at 50% 42%, black 40%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 75% at 50% 42%, black 40%, transparent 100%);
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     animation-duration: 0.001ms !important;

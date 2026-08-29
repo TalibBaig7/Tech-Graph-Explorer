@@ -8,6 +8,7 @@ import GraphView from './GraphView';
 import NodeDetailPanel from './NodeDetailPanel';
 import StateBanner from './StateBanner';
 import Legend from './Legend';
+import PathFinder from './PathFinder';
 
 export default function ExplorerContent() {
   const router = useRouter();
@@ -17,8 +18,9 @@ export default function ExplorerContent() {
 
   const [graph, setGraph] = useState(null);
   const [selectedNode, setSelectedNode] = useState(null);
-  const [status, setStatus] = useState('idle'); // idle | loading | error | not-found
+  const [status, setStatus] = useState('idle');
   const [errorMessage, setErrorMessage] = useState('');
+  const [compareOpen, setCompareOpen] = useState(false);
 
   const fetchGraph = useCallback(async (name, hopCount) => {
     setStatus('loading');
@@ -59,31 +61,55 @@ export default function ExplorerContent() {
 
   const nodeCount = graph?.nodes.length ?? 0;
   const linkCount = graph?.links.length ?? 0;
-
   const hopOptions = useMemo(() => [1, 2, 3], []);
 
   return (
-    <main className="mx-auto flex min-h-screen max-w-6xl flex-col gap-5 px-5 py-6 sm:px-8">
-      <header className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex items-center gap-3">
-          <Link href="/" className="text-sm font-medium text-muted hover:text-accent">
-            &larr; Explorer
-          </Link>
+    <main className="mx-auto flex min-h-screen max-w-6xl flex-col gap-5 overflow-x-hidden px-5 py-6 sm:px-8">
+      <div className="flex min-w-0 flex-col gap-3">
+        <Link href="/" className="w-fit text-sm font-medium text-muted hover:text-accent">
+          &larr; Explorer
+        </Link>
+
+        <div className="rounded-xl border border-border bg-surface p-3 sm:p-4">
+          <div className="flex items-center gap-2.5">
+            <div className="min-w-0 flex-1">
+              <SearchBar placeholder="Jump to another node…" onSelect={(r) => navigateTo(r.name)} />
+            </div>
+            <button
+              type="button"
+              onClick={() => setCompareOpen((v) => !v)}
+              aria-expanded={compareOpen}
+              className={`flex shrink-0 items-center gap-1.5 rounded-md border px-3 py-2.5 text-sm font-medium transition ${
+                compareOpen ? 'border-accent text-accent' : 'border-border text-muted hover:text-ink'
+              }`}
+            >
+              <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="5" cy="12" r="2.5" stroke="currentColor" strokeWidth="2" />
+                <circle cx="19" cy="12" r="2.5" stroke="currentColor" strokeWidth="2" />
+                <path d="M7.5 12h9" stroke="currentColor" strokeWidth="2" strokeDasharray="2 2" />
+              </svg>
+              <span className="hidden sm:inline">Compare</span>
+              <svg
+                className={`h-3 w-3 transition-transform ${compareOpen ? 'rotate-180' : ''}`}
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </button>
+          </div>
+
+          {compareOpen && (
+            <div className="mt-3.5 border-t border-border pt-3.5">
+              <PathFinder initialFrom={centerName} onFocusNode={(name) => navigateTo(name)} />
+            </div>
+          )}
         </div>
-        <div className="w-full sm:max-w-sm">
-          <SearchBar
-            placeholder="Jump to another node…"
-            onSelect={(r) => navigateTo(r.name)}
-          />
-        </div>
-      </header>
+      </div>
 
       {!centerName && (
-        <StateBanner
-          variant="empty"
-          title="Nothing selected yet"
-          description="Search for a technology, skill, role, or concept above to start exploring."
-        />
+        <StateBanner variant="empty" title="Nothing selected yet" description="Search for a technology, skill, role, or concept above to start exploring." />
       )}
 
       {centerName && (
@@ -103,9 +129,7 @@ export default function ExplorerContent() {
                   key={h}
                   type="button"
                   onClick={() => setHops(h)}
-                  className={`rounded-md px-3 py-1 text-xs font-medium transition ${
-                    h === hops ? 'bg-accent text-white' : 'text-muted hover:text-ink'
-                  }`}
+                  className={`rounded-md px-3 py-1 text-xs font-medium transition ${h === hops ? 'bg-accent text-white' : 'text-muted hover:text-ink'}`}
                 >
                   {h} hop{h === 1 ? '' : 's'}
                 </button>
@@ -121,11 +145,7 @@ export default function ExplorerContent() {
               title="Can't reach the graph database right now"
               description={errorMessage || 'Please try again in a moment.'}
               action={
-                <button
-                  type="button"
-                  onClick={() => fetchGraph(centerName, hops)}
-                  className="rounded-md border border-danger/40 bg-white px-3 py-1.5 text-xs font-medium text-danger hover:bg-danger-bg"
-                >
+                <button type="button" onClick={() => fetchGraph(centerName, hops)} className="rounded-md border border-danger/40 bg-white px-3 py-1.5 text-xs font-medium text-danger hover:bg-danger-bg">
                   Retry
                 </button>
               }
@@ -133,20 +153,28 @@ export default function ExplorerContent() {
           )}
 
           {status === 'not-found' && (
-            <StateBanner
-              variant="empty"
-              title={`No node named "${centerName}"`}
-              description="Try a different search — names are case-insensitive but must match exactly."
-            />
+            <StateBanner variant="empty" title={`No node named "${centerName}"`} description="Try a different search — names are case-insensitive but must match exactly." />
           )}
 
           {status === 'idle' && graph && (
-            <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1fr_320px]">
-              <div className="flex flex-col gap-3">
-                <GraphView data={graph} centerName={centerName} onNodeClick={(n) => setSelectedNode(n)} />
+            <div className="grid min-w-0 grid-cols-1 gap-5 lg:grid-cols-[minmax(0,1fr)_320px]">
+              <div className="flex min-w-0 flex-col gap-3">
+                <GraphView
+                  data={graph}
+                  centerName={centerName}
+                  onNodeClick={(n) => setSelectedNode(n)}
+                  onNodeFocus={(n) => navigateTo(n.name)}
+                />
+                <p className="text-xs text-muted">
+                  Tip: double-click a node to recenter the graph on it. Scroll to browse the page — pinch or Ctrl/Cmd+scroll to zoom the graph itself.
+                </p>
                 <Legend />
               </div>
-              <NodeDetailPanel node={selectedNode} />
+              <NodeDetailPanel
+                node={selectedNode}
+                isCenter={selectedNode?.name === centerName}
+                onFocus={(n) => navigateTo(n.name)}
+              />
             </div>
           )}
         </>

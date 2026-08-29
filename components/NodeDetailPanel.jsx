@@ -23,7 +23,7 @@ const TYPE_BG = {
  * scoped to the Technology–RELATED_TO subgraph) — other node types still get
  * their description, just without the suggestions section.
  */
-export default function NodeDetailPanel({ node }) {
+export default function NodeDetailPanel({ node, isCenter = false, onFocus }) {
   const [suggestions, setSuggestions] = useState(null);
   const [skills, setSkills] = useState(null);
   const [status, setStatus] = useState('idle'); // idle | loading | error
@@ -57,14 +57,14 @@ export default function NodeDetailPanel({ node }) {
 
   if (!node) {
     return (
-      <div className="rounded-xl border border-border bg-surface p-5 text-sm text-muted">
+      <div className="flex h-full items-start rounded-xl border border-border bg-surface p-5 text-sm text-muted">
         Click any node in the graph to see its details here.
       </div>
     );
   }
 
   return (
-    <div className="flex flex-col gap-4 rounded-xl border border-border bg-surface p-5">
+    <div className="flex h-full flex-col gap-4 rounded-xl border border-border bg-surface p-5">
       <div>
         <span
           className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-medium"
@@ -80,6 +80,19 @@ export default function NodeDetailPanel({ node }) {
         <h3 className="mt-2 text-lg font-semibold text-ink">{node.name}</h3>
         {node.category && <p className="text-xs text-muted">{node.category}</p>}
         {node.description && <p className="mt-2 text-sm leading-relaxed text-ink">{node.description}</p>}
+        {!isCenter && onFocus && (
+          <button
+            type="button"
+            onClick={() => onFocus(node)}
+            className="mt-3 inline-flex items-center gap-1.5 rounded-md border border-border bg-paper px-2.5 py-1.5 text-xs font-medium text-ink transition hover:border-accent hover:text-accent"
+          >
+            <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="8" stroke="currentColor" strokeWidth="2" />
+              <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+            </svg>
+            Recenter graph on {node.name}
+          </button>
+        )}
       </div>
 
       {node.type === 'Technology' && (
